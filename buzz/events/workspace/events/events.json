@@ -1,0 +1,63 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"mxRQZNRZHn\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Frappe Event</span>\",\"col\":12}},{\"id\":\"wEHHpaSNZl\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Create New Event\",\"col\":3}},{\"id\":\"pa9Rl6XJiA\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Events\",\"col\":4}},{\"id\":\"YTTV5OPJ5h\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Event Host\",\"col\":3}},{\"id\":\"AupvUUrPCo\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"_8AwIRNNUO\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Upcomming Events\",\"col\":4}}]",
+ "creation": "2026-05-06 12:55:14.545428",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "calendar",
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "Events",
+ "links": [],
+ "modified": "2026-05-06 13:12:53.808257",
+ "modified_by": "Administrator",
+ "module": "Events",
+ "name": "Events",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 28.0,
+ "shortcuts": [
+  {
+   "color": "Grey",
+   "doc_view": "New",
+   "label": "Create New Event",
+   "link_to": "Buzz Event",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Green",
+   "doc_view": "List",
+   "format": "{} Published",
+   "label": "Events",
+   "link_to": "Buzz Event",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Cyan",
+   "doc_view": "List",
+   "label": "Event Host",
+   "link_to": "Event Host",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Upcomming Events",
+   "link_to": "Buzz Event",
+   "stats_filter": "[]",
+   "type": "DocType"
+  }
+ ],
+ "title": "Events"
+}
