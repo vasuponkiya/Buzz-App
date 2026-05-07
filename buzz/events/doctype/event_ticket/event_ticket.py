@@ -1,7 +1,8 @@
 # Copyright (c) 2026, vasu and contributors
 # For license information, please see license.txt
 
-# import frappe
+from phonenumbers.util import prnt
+import frappe
 from frappe.model.document import Document
 
 
@@ -14,9 +15,36 @@ class EventTicket(Document):
 	if TYPE_CHECKING:
 		from frappe.types import DF
 
+		amended_from: DF.Link | None
 		attendee_name: DF.Data
 		booking: DF.Link | None
 		event: DF.Link
+		qr_code: DF.AttachImage | None
 		ticket_type: DF.Link
 	# end: auto-generated types
-	pass
+	
+	def after_insert(self):
+		self.generate_qr_code()
+	
+	def generate_qr_code(self):
+		import qrcode
+		import io
+
+		img = qrcode.make(f"{self.name}")
+		output = io.BytesIO()
+		img.save(output, format = "PNG")
+		hex_data = output.getvalue()
+
+		# prnt(f'\n\n\n{hex_data}\n\n\n')
+
+		qr_code_file = frappe.get_doc({
+			"doctype":"File",
+			"content": hex_data,
+			"attached_to_doctype":"Event Ticket",
+			"attached_to_name": self.name,
+			"attached_to_field": "qr_code",
+			"file_name": f"ticket-qr-code-{self.name}.png"
+			}).save()
+
+		self.qr_code = qr_code_file.file_url
+		self.save()
