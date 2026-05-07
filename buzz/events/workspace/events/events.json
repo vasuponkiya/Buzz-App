@@ -1,6 +1,6 @@
 {
  "charts": [],
- "content": "[{\"id\":\"mxRQZNRZHn\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Frappe Event</span>\",\"col\":12}},{\"id\":\"wEHHpaSNZl\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Create New Event\",\"col\":3}},{\"id\":\"pa9Rl6XJiA\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Events\",\"col\":4}},{\"id\":\"YTTV5OPJ5h\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Event Host\",\"col\":3}},{\"id\":\"AupvUUrPCo\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"_8AwIRNNUO\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Upcomming Events\",\"col\":4}},{\"id\":\"z0-wC-w46y\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"bE2y6Bqr5H\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Booking\",\"col\":4}},{\"id\":\"LWCyE7VTIE\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Tickets\",\"col\":4}}]",
+ "content": "[{\"id\":\"mxRQZNRZHn\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Frappe Event</span>\",\"col\":12}},{\"id\":\"wEHHpaSNZl\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Create New Event\",\"col\":3}},{\"id\":\"pa9Rl6XJiA\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Events\",\"col\":4}},{\"id\":\"YTTV5OPJ5h\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Event Host\",\"col\":3}},{\"id\":\"AupvUUrPCo\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"_8AwIRNNUO\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Upcomming Events\",\"col\":4}},{\"id\":\"z0-wC-w46y\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"LWCyE7VTIE\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Tickets\",\"col\":4}},{\"id\":\"bE2y6Bqr5H\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Booking\",\"col\":4}},{\"id\":\"qaXpi2hZQS\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"2ad8dbUdmz\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Proposals</b></span>\",\"col\":12}},{\"id\":\"fUd7PnJ4Ks\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Talk Proposal This week\",\"col\":4}},{\"id\":\"MeM8Y2xv56\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Sponsorship Proposal\",\"col\":4}}]",
  "creation": "2026-05-06 12:55:14.545428",
  "custom_blocks": [],
  "docstatus": 0,
@@ -13,7 +13,7 @@
  "is_hidden": 0,
  "label": "Events",
  "links": [],
- "modified": "2026-05-07 11:08:56.459420",
+ "modified": "2026-05-07 19:22:19.239858",
  "modified_by": "Administrator",
  "module": "Events",
  "name": "Events",
@@ -25,6 +25,14 @@
  "roles": [],
  "sequence_id": 28.0,
  "shortcuts": [
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Upcomming Events",
+   "link_to": "Buzz Event",
+   "stats_filter": "[[\"Buzz Event\",\"start_date\",\"Timespan\",\"this month\",false]]",
+   "type": "DocType"
+  },
   {
    "color": "Grey",
    "doc_view": "New",
@@ -43,6 +51,22 @@
    "type": "DocType"
   },
   {
+   "color": "Orange",
+   "doc_view": "List",
+   "label": "Talk Proposal This week",
+   "link_to": "Talk Proposal",
+   "stats_filter": "[[\"Talk Proposal\",\"creation\",\"Timespan\",\"today\",false]]",
+   "type": "DocType"
+  },
+  {
+   "color": "Green",
+   "doc_view": "List",
+   "label": "Tickets",
+   "link_to": "Event Ticket",
+   "stats_filter": "[[\"Event Ticket\",\"docstatus\",\"=\",\"1\",false]]",
+   "type": "DocType"
+  },
+  {
    "color": "Green",
    "doc_view": "List",
    "format": "{} Published",
@@ -52,10 +76,10 @@
    "type": "DocType"
   },
   {
-   "color": "Green",
+   "color": "Grey",
    "doc_view": "List",
-   "label": "Tickets",
-   "link_to": "Event Ticket",
+   "label": "Sponsorship Proposal",
+   "link_to": "Sponsorship Proposal",
    "stats_filter": "[]",
    "type": "DocType"
   },
@@ -64,14 +88,6 @@
    "doc_view": "List",
    "label": "Event Host",
    "link_to": "Event Host",
-   "stats_filter": "[]",
-   "type": "DocType"
-  },
-  {
-   "color": "Grey",
-   "doc_view": "List",
-   "label": "Upcomming Events",
-   "link_to": "Buzz Event",
    "stats_filter": "[]",
    "type": "DocType"
   }

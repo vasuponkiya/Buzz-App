@@ -144,23 +144,42 @@
  "index_web_pages_for_search": 1,
  "links": [
   {
+   "group": "Sposorship",
    "link_doctype": "Event Sponsor",
    "link_fieldname": "event"
   },
   {
+   "group": "Sposorship",
+   "link_doctype": "Sponsorship Tier",
+   "link_fieldname": "event"
+  },
+  {
+   "group": "Ticketing",
    "link_doctype": "Event Booking",
    "link_fieldname": "event"
   },
   {
+   "group": "Ticketing",
    "link_doctype": "Event Ticket",
    "link_fieldname": "event"
   },
   {
+   "group": "Ticketing",
    "link_doctype": "Event Booking Type",
+   "link_fieldname": "event"
+  },
+  {
+   "group": "Proposals",
+   "link_doctype": "Talk Proposal",
+   "link_fieldname": "event"
+  },
+  {
+   "group": "Proposals",
+   "link_doctype": "Sponsorship Proposal",
    "link_fieldname": "event"
   }
  ],
- "modified": "2026-05-07 10:49:52.701831",
+ "modified": "2026-05-07 19:01:43.946817",
  "modified_by": "Administrator",
  "module": "Events",
  "name": "Buzz Event",

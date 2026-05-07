@@ -1,13 +1,15 @@
 {
  "actions": [],
  "allow_rename": 1,
- "autoname": "prompt",
  "creation": "2026-05-06 12:50:31.353604",
  "doctype": "DocType",
  "engine": "InnoDB",
  "field_order": [
+  "company_name",
   "logo",
-  "event"
+  "column_break_fnfi",
+  "event",
+  "tier"
  ],
  "fields": [
   {
@@ -20,16 +22,33 @@
    "fieldtype": "Link",
    "label": "Event",
    "options": "Buzz Event"
+  },
+  {
+   "fieldname": "company_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Company Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_fnfi",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "tier",
+   "fieldtype": "Link",
+   "label": "Tier",
+   "options": "Sponsorship Tier",
+   "reqd": 1
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-05-06 12:51:27.817275",
+ "modified": "2026-05-07 18:50:44.759498",
  "modified_by": "Administrator",
  "module": "Events",
  "name": "Event Sponsor",
- "naming_rule": "Set by user",
  "owner": "Administrator",
  "permissions": [
   {

@@ -6,4 +6,17 @@ from frappe.model.document import Document
 
 
 class EventSponsor(Document):
+	# begin: auto-generated types
+	# This code is auto-generated. Do not modify anything in this block.
+
+	from typing import TYPE_CHECKING
+
+	if TYPE_CHECKING:
+		from frappe.types import DF
+
+		company_name: DF.Data
+		event: DF.Link | None
+		logo: DF.AttachImage | None
+		tier: DF.Link
+	# end: auto-generated types
 	pass
