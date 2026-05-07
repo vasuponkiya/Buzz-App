@@ -1,6 +1,5 @@
 {
  "actions": [],
- "allow_rename": 1,
  "autoname": "autoincrement",
  "creation": "2025-07-19 11:28:39.634220",
  "doctype": "DocType",
@@ -147,9 +146,21 @@
   {
    "link_doctype": "Event Sponsor",
    "link_fieldname": "event"
+  },
+  {
+   "link_doctype": "Event Booking",
+   "link_fieldname": "event"
+  },
+  {
+   "link_doctype": "Event Ticket",
+   "link_fieldname": "event"
+  },
+  {
+   "link_doctype": "Event Booking Type",
+   "link_fieldname": "event"
   }
  ],
- "modified": "2026-03-23 17:37:37.770911",
+ "modified": "2026-05-07 10:49:52.701831",
  "modified_by": "Administrator",
  "module": "Events",
  "name": "Buzz Event",
