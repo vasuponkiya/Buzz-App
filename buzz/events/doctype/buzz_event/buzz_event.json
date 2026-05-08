@@ -165,7 +165,7 @@
   },
   {
    "group": "Ticketing",
-   "link_doctype": "Event Booking Type",
+   "link_doctype": "Event Ticket Type",
    "link_fieldname": "event"
   },
   {
@@ -177,9 +177,14 @@
    "group": "Proposals",
    "link_doctype": "Sponsorship Proposal",
    "link_fieldname": "event"
+  },
+  {
+   "group": "Ticketing",
+   "link_doctype": "Ticket Add-on",
+   "link_fieldname": "event"
   }
  ],
- "modified": "2026-05-07 19:01:43.946817",
+ "modified": "2026-05-07 19:49:38.914697",
  "modified_by": "Administrator",
  "module": "Events",
  "name": "Buzz Event",
