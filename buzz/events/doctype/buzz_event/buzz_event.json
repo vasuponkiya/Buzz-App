@@ -125,7 +125,8 @@
    "default": "0",
    "fieldname": "is_published",
    "fieldtype": "Check",
-   "label": "Is Published?"
+   "label": "Is Published?",
+   "read_only": 1
   },
   {
    "fieldname": "tab_2_tab",
@@ -184,7 +185,7 @@
    "link_fieldname": "event"
   }
  ],
- "modified": "2026-05-07 19:49:38.914697",
+ "modified": "2026-05-08 17:20:54.203826",
  "modified_by": "Administrator",
  "module": "Events",
  "name": "Buzz Event",
