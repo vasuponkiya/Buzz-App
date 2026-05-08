@@ -6,18 +6,22 @@
  "doctype": "DocType",
  "engine": "InnoDB",
  "field_order": [
-  "section_break_vzp1"
+  "event"
  ],
  "fields": [
   {
-   "fieldname": "section_break_vzp1",
-   "fieldtype": "Section Break"
+   "fieldname": "event",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Event",
+   "options": "Buzz Event",
+   "reqd": 1
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-05-07 19:08:48.760107",
+ "modified": "2026-05-08 17:39:25.163429",
  "modified_by": "Administrator",
  "module": "Events",
  "name": "Event Track",
@@ -40,6 +44,7 @@
  "quick_entry": 1,
  "row_format": "Dynamic",
  "rows_threshold_for_grid_search": 20,
+ "search_fields": "event",
  "sort_field": "modified",
  "sort_order": "DESC",
  "states": []

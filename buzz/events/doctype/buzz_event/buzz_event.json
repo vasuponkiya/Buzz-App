@@ -183,9 +183,14 @@
    "group": "Ticketing",
    "link_doctype": "Ticket Add-on",
    "link_fieldname": "event"
+  },
+  {
+   "group": "General",
+   "link_doctype": "Event Track",
+   "link_fieldname": "event"
   }
  ],
- "modified": "2026-05-08 17:20:54.203826",
+ "modified": "2026-05-08 17:35:30.254766",
  "modified_by": "Administrator",
  "module": "Events",
  "name": "Buzz Event",
