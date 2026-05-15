@@ -67,6 +67,7 @@
    "fieldname": "qr_code",
    "fieldtype": "Attach Image",
    "label": "QR Code",
+   "no_copy": 1,
    "read_only": 1
   },
   {

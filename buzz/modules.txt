@@ -1,4 +1,4 @@
 Buzz
 Events
-Tickitting
+Ticketing
 Proposals
