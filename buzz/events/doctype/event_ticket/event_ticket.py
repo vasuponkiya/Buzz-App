@@ -25,23 +25,16 @@ class EventTicket(Document):
 		ticket_type: DF.Link
 	# end: auto-generated types
 	
-	def after_insert(self):
+	def before_submit(self):
 		self.generate_qr_code()
 	
 	def generate_qr_code(self):
-		import qrcode
-		import io
 
-		img = qrcode.make(f"{self.name}")
-		output = io.BytesIO()
-		img.save(output, format = "PNG")
-		hex_data = output.getvalue()
-
-		# prnt(f'\n\n\n{hex_data}\n\n\n')
+		qr_data = make_qr_img_with_data(f"{self.name}")
 
 		qr_code_file = frappe.get_doc({
 			"doctype":"File",
-			"content": hex_data,
+			"content": qr_data,
 			"attached_to_doctype":"Event Ticket",
 			"attached_to_name": self.name,
 			"attached_to_field": "qr_code",
@@ -49,4 +42,30 @@ class EventTicket(Document):
 			}).save()
 
 		self.qr_code = qr_code_file.file_url
-		self.save()
+		# self.save()
+		
+def make_qr_img_with_data(data: str) -> bytes:
+
+	import qrcode
+	from qrcode.image.styledpil import StyledPilImage
+	from qrcode.image.styles.moduledrawers.pil import CircleModuleDrawer
+	import io
+
+	qr = qrcode.QRCode(
+		version=1,
+		error_correction=qrcode.constants.ERROR_CORRECT_L,
+		box_size=10,
+		border=4,
+	)
+	qr.add_data(f"{self.name}")
+	qr.make(fit=True)
+
+	img = qr.make_image(
+		image_factory=StyledPilImage,
+		module_drawer=CircleModuleDrawer(),
+	)
+
+	# img = qrcode.make(f"{self.name}")
+	output = io.BytesIO()
+	img.save(output, format = "PNG")
+	return output.getvalue()
